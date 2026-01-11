@@ -771,7 +771,7 @@ PRODUCT_PACKAGES += \
     libwvhidl \
     libxmi_high_dynamic_range \
     libxml \
-    libxml2_vendor \
+   # gram-vendor.mk
     libxtadapter \
     qcrild_librilutils \
     qtibus \
